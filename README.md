@@ -94,9 +94,9 @@ K.M.K. Boraste English Medium School
 
 📧 Email: shravanibhandare31@gmail.com
 
-💻 GitHub: https://www.linkedin.com/in/shravani-bhandare
+💻 GitHub:https://github.com/shravanibhandare31 
 
-🔗 LinkedIn: https://github.com/shravanibhandare31
+🔗 LinkedIn:https://www.linkedin.com/in/shravani-bhandare
 
 ✨ "Learning, Building, and Growing Every Day!"
 
